@@ -103,8 +103,7 @@ PDF is named `[serial]_Beam_Analysis_Report.pdf`; each run also creates a
 loading diagram (LD), shear force diagram (SFD), bending moment diagram (BMD),
 axial force diagram (AFD), and elastic curve in `output/diagrams/`. The report
 includes the input data, support reactions, Macaulay equations, critical
-points, diagrams, and summary results. Its page header links to
-[sakibzyx.github.io](https://sakibzyx.github.io).
+points, diagrams, and summary results.
 
 Serial numbering continues from the highest existing report or diagram number.
 Existing generated files are not overwritten.
