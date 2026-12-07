@@ -1,11 +1,6 @@
 # Determinate Beam Analysis
 
-A Python-based beam analysis tool that calculates reactions, forces, slope, and deflection, then generates engineering diagrams and a PDF report.
-
-A Python tool for analyzing determinate beams. Enter beam geometry, support
-conditions, and loads in the terminal to calculate reactions, internal forces,
-slope, and deflection. Each completed analysis automatically generates a
-numbered A4 PDF report and five high-resolution diagrams.
+A Python-based tool for analyzing statically determinate beams. Enter beam geometry, support conditions, and loads through an interactive terminal interface to calculate support reactions, internal forces, slope, and deflection. Each completed analysis automatically generates a numbered A4 PDF report and five high-resolution engineering diagrams.
 
 ## Features
 
